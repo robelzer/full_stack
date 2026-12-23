@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>StudentTrack</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="card">
+    <h1>StudentTrack</h1>
+    <p class="sub">Student progress and pass prediction</p>
+ 
+    <form id="student-form">
+      <div class="grid">
+        <input id="f-name" placeholder="Student name" required>
+        <input id="f-hours" type="number" min="0" max="60" step="0.5"
+               placeholder="Study hours / week" required>
+        <input id="f-att" type="number" min="0" max="100"
+               placeholder="Attendance %" required>
+        <input id="f-prev" type="number" min="0" max="100"
+               placeholder="Previous score" required>
+        <button type="submit">Add student</button>
+      </div>
+    </form>
+ 
+    <p id="summary" class="summary"></p>
+    <div class="table-wrap">
+      <table>
+        <thead>
+          <tr>
+            <th>Name</th><th>Hours</th><th>Attendance</th>
+            <th>Previous</th><th>Status</th><th>Action</th>
+          </tr>
+        </thead>
+        <tbody id="student-body"></tbody>
+      </table>
+    </div>
+  </main>
+  <script src="script.js"></script>
+</body>
+</html>
